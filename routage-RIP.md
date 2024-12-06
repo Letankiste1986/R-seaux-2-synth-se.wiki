@@ -3,7 +3,7 @@ Welcome to the R-seaux-2-synth-se wiki!
 
 RAPPEL: à quoi sert un router?
 
-Un router sert à faire transiter des paquets de données d'une interface réseau vers une autre.
+Un router permet l'échange d'information à travers les différents segments et réseaux.
 
 Avantage du routage RIP par rapport au routage statique:
 
