@@ -17,10 +17,10 @@ Un router permet l'échange d'information à travers les différents segments et
 
 ---
 
-**exemple de routage statique : **
+**exemple de routage statique :**
 R1(config)#ip route 192.168.30.0 255.255.255.0 192.168.20.254
 
-**exemple en routage RIP : **
+**exemple en routage RIP :**
 R1(config)# router rip
 R1(config-router)#network 192.168.30.0
 R1(config-router)#network 192.168.20.0
@@ -118,7 +118,7 @@ Le routage dynamique à vecteur de distance est une approche simple et efficace 
 
 ---
 
-**Le hold-down timer **
+**Le hold-down timer :** 
 
 Le hold-down timer (compteur de retenue) est un mécanisme utilisé dans les protocoles de routage à vecteur de distance, comme RIP, pour stabiliser le réseau en cas de changement. Lorsqu'une route devient inaccessible ou que sa métrique augmente soudainement, elle est placée dans un état de retenue. Pendant cette période, les mises à jour pour cette route sont ignorées, sauf si elles proposent un chemin plus court. Ce mécanisme empêche la propagation des informations incorrectes ou instables et limite les boucles de routage. À l'expiration du timer, la route est soit mise à jour avec des informations valides, soit supprimée si aucune alternative n'est trouvée. Bien que le hold-down timer améliore la stabilité, il rallonge le temps de convergence du réseau.
 
