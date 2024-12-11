@@ -39,3 +39,38 @@ Ce retour peut nous aider à identifier plusieurs erreurs:
 ---
 
 **Diagnostics couche 2**
+
+• Vérification de la détection de porteuse (LED);
+
+• Vérification d'une activité (keepalive).
+
+
+![image](https://github.com/user-attachments/assets/83f40f3e-a9e6-4848-a230-4ca492aed001)
+
+![image](https://github.com/user-attachments/assets/bf593613-0d89-4182-b76c-efc8379c2fdc)
+
+![image](https://github.com/user-attachments/assets/49ee6a4b-0aa5-45b9-900f-37b62d77c9c4)
+
+---
+
+**Diagnostics couche 3**
+
+![image](https://github.com/user-attachments/assets/1c9b3a63-8cac-4705-8be5-e7dc432b47d4)
+
+
+![image](https://github.com/user-attachments/assets/81fe6834-904c-4527-81ee-0215584d365e)
+
+
+![image](https://github.com/user-attachments/assets/7b24090e-8af6-413b-8f95-52e91d2f46ce)
+
+
+![image](https://github.com/user-attachments/assets/d803846a-a10e-4817-b837-f41b9540ecee)
+
+
+![image](https://github.com/user-attachments/assets/9fbcd22f-c6b7-4ee1-be88-becddaa67dc7)
+
+---
+
+**Diagnostics couches 4 à 7**
+
+![image](https://github.com/user-attachments/assets/d1a4cca8-fcfc-454e-8620-b6f3298f9772)
