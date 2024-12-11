@@ -74,3 +74,12 @@ Ce retour peut nous aider à identifier plusieurs erreurs:
 **Diagnostics couches 4 à 7**
 
 ![image](https://github.com/user-attachments/assets/d1a4cca8-fcfc-454e-8620-b6f3298f9772)
+
+---
+
+###**Questions types sur les diagnostics**
+
+![image](https://github.com/user-attachments/assets/4a3c93d6-5143-4d73-84e9-be0710cab808)
+
+
+réponse : La commande no shutdown n'a pas été exécutée sur l'interface.
